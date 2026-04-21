@@ -1,0 +1,5 @@
+version: "2"
+tunnels:
+  tgshop-api:
+    proto: http
+    addr: 8080
